@@ -18,13 +18,13 @@ For Adding Data to build the tree there are two ways:
 
 ## Modification 
 
-To adjust your configuration to the data, you should name your features, that describe the example values in the configuration. Then set the number of the features that you use ** **(the class value is not included)** ** . Then create a class with properties which have the same names  as the names of the features in the configuration. This class should implement IDataEntity Interface and inherit ADataEntity. Last go back to the config file and the Type of the class in the TypeOfObject property. 
+To adjust your configuration to the data, you should name your features, that describe the example values in the configuration. Then set the number of the features that you use ****(the class value is not included)**** . Then create a class with properties which have the same names  as the names of the features in the configuration. This class should implement IDataEntity Interface and inherit ADataEntity. Last go back to the config file and the Type of the class in the TypeOfObject property. 
 
-** Thats it you are ready to go ! ** :) 
+**Thats it you are ready to go** :) 
 
 
 ## Result 
 
 In the end the tree is export as JSON in the results folder of the project, according to the current Time. :)
 
-** Currently only JSON Format is supported. **
+**Currently only JSON Format is supported.**
