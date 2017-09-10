@@ -31,3 +31,7 @@ Example:
 In the end the tree is export as JSON in the results folder of the project, according to the current Time. :)
 
 **Currently only JSON Format is supported.**
+
+## Experimental console interface is being developed !
+
+[Video](https://drive.google.com/file/d/0B-hO0k4MaF_La2pqWTdlSkRzR0k/view)
